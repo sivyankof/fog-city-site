@@ -1,48 +1,54 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fog City · Туман города</title>
-<meta name="description" content="Fog City, a walking game: the fog over a map of your real city clears where you have walked. «Туман города» — игра для прогулок.">
+<meta name="description" content="Fog City, a walking game: the fog over a map of your real city clears where you walk. «Туман города» — игра для прогулок: туман над картой расходится там, где вы прошли.">
 <link rel="canonical" href="https://sivyankof.github.io/fog-city-site/">
-<meta name="theme-color" content="#12172f">
-<link rel="icon" href="img/icon-64.png">
-<link rel="apple-touch-icon" href="img/icon-192.png">
-<link rel="stylesheet" href="style.css">
-<link rel="preload" as="image" href="img/town-fog.webp">
-</head>
-<body class="home">
-<header class="top">
-<a class="brand" href="index.html"><img src="img/icon-64.png" width="36" height="36" alt=""><span data-lang="ru" lang="ru">Туман города</span><span data-lang="en" lang="en">Fog City</span></a>
-<nav class="lang" aria-label="Language"><a href="?lang=ru" data-pick="ru" lang="ru">Русский</a><a href="?lang=en" data-pick="en" lang="en">English</a></nav>
-</header>
-<div class="world">
-<img class="town" src="img/town.webp" width="1680" height="1680" alt="" data-fog="img/town-fog.webp">
-<canvas></canvas>
-<svg viewBox="0 0 2048 2048" preserveAspectRatio="none" aria-hidden="true"><path class="thread" d="M560 1990C660 1930 760 1880 880 1800S1130 1660 1200 1540S1180 1370 1060 1270S850 1170 830 1070S900 940 960 880S1000 800 975 760" stroke="#ffb640" stroke-opacity=".28" stroke-width="30"/><path class="thread" d="M560 1990C660 1930 760 1880 880 1800S1130 1660 1200 1540S1180 1370 1060 1270S850 1170 830 1070S900 940 960 880S1000 800 975 760" stroke="#ffd67a" stroke-width="10"/>
-<g class="spark"><circle r="46" fill="#ffd67a" fill-opacity=".28"/><circle r="17" fill="#fff6d8" stroke="#ffb640" stroke-width="6"/></g></svg>
-<div class="stage"><img class="logo" src="img/logo.webp" width="620" height="554" alt="Fog City"><img class="hero" src="img/hero.webp" width="644" height="760" alt="">
-<p class="glass" data-lang="ru" lang="ru">Каждая прогулка — игра. Туман над картой вашего города рассеивается там, где вы прошли.</p><p class="glass" data-lang="en" lang="en">Every walk is a game. The fog over a map of your city clears where you have walked.</p></div>
-</div>
-<div class="night"><main><h1 class="hide"><span data-lang="ru" lang="ru">Туман города</span><span data-lang="en" lang="en">Fog City</span></h1>
-<h2 class="big"><span data-lang="ru" lang="ru">Как проходит прогулка</span><span data-lang="en" lang="en">How a walk goes</span></h2>
-<ol class="walk">
-<li><svg viewBox="0 0 900 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C90 -10 210 -10 300 74S510 140 600 60S810 0 900 74"/></svg><img src="img/go-lantern.webp" width="330" height="330" alt=""><div><b><span data-lang="ru" lang="ru">В путь</span><span data-lang="en" lang="en">Let’s go</span></b><span data-lang="ru" lang="ru">Нажмите кнопку и уберите телефон. Игра запишет ваш путь.</span><span data-lang="en" lang="en">Tap the button and put the phone away. The game records your route.</span></div></li>
-<li><img src="img/chest-open.webp" width="192" height="192" alt=""><div><b><span data-lang="ru" lang="ru">Тайники</span><span data-lang="en" lang="en">Caches</span></b><span data-lang="ru" lang="ru">В тумане ждут тайники с искрами. Дойдите до них.</span><span data-lang="en" lang="en">Caches full of sparks wait in the fog. Walk up to them.</span></div></li>
-<li><img src="img/flag.webp" width="144" height="144" alt=""><div><b><span data-lang="ru" lang="ru">Кварталы</span><span data-lang="en" lang="en">Blocks</span></b><span data-lang="ru" lang="ru">Обойдите квартал со всех сторон, и он ваш.</span><span data-lang="en" lang="en">Walk around every side of a block and it is yours.</span></div></li>
-<li><img src="img/empty-globe.webp" width="360" height="360" alt=""><div><b><span data-lang="ru" lang="ru">Весь мир</span><span data-lang="en" lang="en">The whole world</span></b><span data-lang="ru" lang="ru">Отдаляйте карту: от своей улицы до земного шара.</span><span data-lang="en" lang="en">Zoom out from your street to the whole globe.</span></div></li>
-</ol>
-<div class="doors">
-<a class="glass" href="support.html"><img src="img/empty-friends.webp" width="360" height="360" alt=""><b><span data-lang="ru" lang="ru">Поддержка</span><span data-lang="en" lang="en">Support</span></b><span data-lang="ru" lang="ru">Напишите нам или найдите ответ в частых вопросах.</span><span data-lang="en" lang="en">Write to us or find an answer in the common questions.</span></a>
-<a class="glass" href="privacy.html"><img src="img/empty-map.webp" width="360" height="360" alt=""><b><span data-lang="ru" lang="ru">Приватность</span><span data-lang="en" lang="en">Privacy</span></b><span data-lang="ru" lang="ru">Какие данные нужны игре и кто их видит.</span><span data-lang="en" lang="en">What data the game needs and who sees it.</span></a>
-<a class="glass" href="delete.html"><img src="img/empty-door.webp" width="360" height="360" alt=""><b><span data-lang="ru" lang="ru">Удаление профиля</span><span data-lang="en" lang="en">Delete profile</span></b><span data-lang="ru" lang="ru">Как стереть профиль и всё, что лежит на сервере.</span><span data-lang="en" lang="en">How to erase your profile and everything on the server.</span></a>
-</div></main></div>
-<footer>
-<nav><a href="privacy.html"><span data-lang="ru" lang="ru">Приватность</span><span data-lang="en" lang="en">Privacy</span></a><a href="support.html"><span data-lang="ru" lang="ru">Поддержка</span><span data-lang="en" lang="en">Support</span></a><a href="delete.html"><span data-lang="ru" lang="ru">Удаление профиля</span><span data-lang="en" lang="en">Delete profile</span></a></nav>
-<p>© 2026 Artsiom Siviankou<span class="dot"> · </span><a href="mailto:fogcity.game@icloud.com">fogcity.game@icloud.com</a></p>
-</footer>
-<script src="lang.js"></script>
-<script src="fog.js"></script>
-</body>
-</html>
+<meta property="og:title" content="Fog City · Туман города"><meta property="og:description" content="Every walk is a game. Каждая прогулка — игра."><meta property="og:type" content="website"><meta property="og:image" content="https://sivyankof.github.io/fog-city-site/home/share.jpg">
+<meta name="theme-color" content="#070e2a">
+<link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preload" href="home/chest.webp" as="image"><link rel="stylesheet" href="home/style.css"></head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header><a href="#home" class="brand"><img src="img/icon-64.png" width="38" height="38" alt=""><span data-lang="ru" lang="ru">Туман города</span><span data-lang="en" lang="en">Fog City</span></a>
+<nav class="menu"><a href="#home"><span data-lang="ru" lang="ru">Главная</span><span data-lang="en" lang="en">Home</span></a><a href="#gameplay"><span data-lang="ru" lang="ru">Как играть</span><span data-lang="en" lang="en">Gameplay</span></a><a href="#rewards"><span data-lang="ru" lang="ru">Награды</span><span data-lang="en" lang="en">Rewards</span></a><a href="#styles"><span data-lang="ru" lang="ru">Стили</span><span data-lang="en" lang="en">Styles</span></a><a href="#faq"><span data-lang="ru" lang="ru">Вопросы</span><span data-lang="en" lang="en">FAQ</span></a></nav>
+<div class="pick" aria-label="Language"><a href="?lang=ru" data-pick="ru" lang="ru" aria-label="Русский">RU</a><a href="?lang=en" data-pick="en" lang="en" aria-label="English">EN</a></div>
+<button id="motion"></button><button id="menu">☰</button></header>
+<main>
+<div id="home"><section id="opening">
+<div class="sky"></div><div class="mist"></div>
+<div class="phone anchor" aria-hidden="true"></div><div class="phone device" aria-hidden="true"><div class="map"></div></div>
+<div class="tracker"><small><span data-lang="ru" lang="ru">Нью-Йорк</span><span data-lang="en" lang="en">New York</span> · <span class="where"></span></small><div class="meter"><i></i></div><b></b></div>
+<div class="victory"><small>✦ &nbsp; <span data-lang="ru" lang="ru">Туман города</span><span data-lang="en" lang="en">Fog City</span> &nbsp; ✦</small><h2></h2></div>
+<div class="intro"><img src="img/logo.webp" width="620" height="554" alt="Fog City" fetchpriority="high">
+<small><span data-lang="ru" lang="ru">Игра для прогулок</span><span data-lang="en" lang="en">Mobile walking game</span></small><h1><span data-lang="ru" lang="ru">Каждая прогулка — <em>игра.</em></span><span data-lang="en" lang="en">Every walk is <em>a game.</em></span></h1>
+<p><span data-lang="ru" lang="ru">Карту вашего города закрывает туман. Он расходится там, где вы прошли. Обойдите квартал со всех сторон, и&nbsp;он&nbsp;ваш.</span><span data-lang="en" lang="en">Fog covers the map of your city and clears where you walk. Go all the way around a block and it is yours.</span></p>
+<div class="actions"><button class="gold play"><svg viewBox="0 0 20 20"><path d="M4 3Q4 0 7 2L18 9Q20 10 18 12L7 19Q4 20 4 17Z" fill="currentColor"/></svg><span data-lang="ru" lang="ru">Смотреть</span><span data-lang="en" lang="en">Watch a walk</span></button><a class="outline" href="#gameplay"><svg><use href="#book"/></svg><span data-lang="ru" lang="ru">Как играть</span><span data-lang="en" lang="en">How to play</span></a></div>
+<p class="soon"><span data-lang="ru" lang="ru">Скоро в App Store и Google Play</span><span data-lang="en" lang="en">Coming soon to the App Store and Google Play</span></p></div>
+<a class="scroll" href="#walk"><span data-lang="ru" lang="ru">Листайте, чтобы идти</span><span data-lang="en" lang="en">Scroll to walk</span><i></i></a>
+<a id="skip" href="#gameplay"><span data-lang="ru" lang="ru">Пропустить</span><span data-lang="en" lang="en">Skip</span> ↓</a>
+</section>
+<div id="walk"></div></div>
+<div class="story"><div class="stage"><div class="town"></div></div>
+<section id="gameplay"><article><h2><span data-lang="ru" lang="ru">Обойдите квартал.<br><em>Он ваш.</em></span><span data-lang="en" lang="en">Walk a block.<br><em>Make it yours.</em></span></h2><p><span data-lang="ru" lang="ru">В следующий раз идите домой длинной дорогой. Сверните за угол, пройдите соседнюю улицу и замкните круг. Туман разойдётся вдоль вашего пути, а весь квартал станет вашим. Завтра попробуйте соседний.</span><span data-lang="en" lang="en">On your next walk, take the long way home. Turn a corner, follow the next street and close the loop. The fog clears along your path, and the whole block becomes yours. Tomorrow, try the one next door.</span></p><button class="gold play"><span data-lang="ru" lang="ru">Смотреть прогулку</span><span data-lang="en" lang="en">Watch a walk</span> &nbsp; →</button></article></section>
+<section id="rewards"><article><h2><span data-lang="ru" lang="ru">Немного золота<br><em>каждый день.</em></span><span data-lang="en" lang="en">A little gold<br><em>in every day.</em></span></h2>
+<ul class="gifts"><li><img src="home/gem-day.webp" width="58" height="58" alt=""><div><b><span data-lang="ru" lang="ru">Тайник дня</span><span data-lang="en" lang="en">Daily cache</span></b><span data-lang="ru" lang="ru">Каждый день новый, недалеко от&nbsp;вас.</span><span data-lang="en" lang="en">A new one every day, not far from you.</span></div></li>
+<li><img src="home/flame.webp" width="58" height="58" alt=""><div><b><span data-lang="ru" lang="ru">Серия дней</span><span data-lang="en" lang="en">Streak</span></b><span data-lang="ru" lang="ru">Гуляйте день за днём: чем длиннее серия, тем больше искр.</span><span data-lang="en" lang="en">Walk day after day: a longer streak brings more sparks.</span></div></li>
+<li><img src="home/cup.webp" width="58" height="58" alt=""><div><b><span data-lang="ru" lang="ru">Достижения</span><span data-lang="en" lang="en">Achievements</span></b><span data-lang="ru" lang="ru">За первые шаги, кварталы и далёкие прогулки.</span><span data-lang="en" lang="en">For first steps, blocks and long walks.</span></div></li></ul></article></section></div>
+<section id="styles"><div><h2><span data-lang="ru" lang="ru">Три стиля <em>одной карты.</em></span><span data-lang="en" lang="en">Three styles <em>of one map.</em></span></h2>
+<div class="looks"><figure><img src="home/style-night.webp" width="960" height="528" alt=""><figcaption><span data-lang="ru" lang="ru">Ночь</span><span data-lang="en" lang="en">Night</span></figcaption></figure><figure><img src="home/style-paint.webp" width="960" height="528" alt=""><figcaption><span data-lang="ru" lang="ru">Живопись</span><span data-lang="en" lang="en">Painting</span></figcaption></figure><figure><img src="home/style-neon.webp" width="960" height="528" alt=""><figcaption><span data-lang="ru" lang="ru">Неон</span><span data-lang="en" lang="en">Neon</span></figcaption></figure></div></div></section>
+<section id="faq"><article><h2><span data-lang="ru" lang="ru">Перед <em>выходом</em></span><span data-lang="en" lang="en">Before you <em>set off</em></span></h2>
+<details open><summary><span data-lang="ru" lang="ru">Как устроена игра?</span><span data-lang="en" lang="en">How does Fog City work?</span></summary><p><span data-lang="ru" lang="ru">Игра показывает настоящую карту вашего города под туманом. Туман расходится там, где вы идёте. Отдалите карту и увидите, сколько мира уже открыто.</span><span data-lang="en" lang="en">The game shows the real map of your city under fog. The fog clears where you walk. Zoom out to see how much of the world you’ve uncovered.</span></p></details>
+<details><summary><span data-lang="ru" lang="ru">Эта страница следит, где я?</span><span data-lang="en" lang="en">Does this page track my location?</span></summary><p><span data-lang="ru" lang="ru">Нет. Здесь показан пример прогулки, ваше место страница не спрашивает. Какие данные нужны самой игре, написано на странице <a href="privacy.html">«Приватность»</a>.</span><span data-lang="en" lang="en">No. This is a sample walk, and the page does not ask where you are. The <a href="privacy.html">Privacy</a> page says what data the game itself needs.</span></p></details>
+<details><summary><span data-lang="ru" lang="ru">Можно сменить вид карты?</span><span data-lang="en" lang="en">Can I change how my map looks?</span></summary><p><span data-lang="ru" lang="ru">Да, в настройках игры. «Ночь» и «Живопись» бесплатные, «Неон» продаётся отдельно.</span><span data-lang="en" lang="en">Yes, in the game settings. Night and Painting are free, Neon is a separate purchase.</span></p></details>
+<details><summary><span data-lang="ru" lang="ru">Где посмотреть свои успехи?</span><span data-lang="en" lang="en">Where can I see my progress?</span></summary><p><span data-lang="ru" lang="ru">Откройте итог недели: там километры, время в пути, искры и серия дней.</span><span data-lang="en" lang="en">Open the week summary to see distance, walking time, sparks and your streak.</span></p></details>
+<a href="#home" class="top">↑ &nbsp; <span data-lang="ru" lang="ru">Наверх</span><span data-lang="en" lang="en">Back to the top</span></a></article></section>
+</main>
+<footer><nav><a href="privacy.html"><span data-lang="ru" lang="ru">Приватность</span><span data-lang="en" lang="en">Privacy</span></a><a href="support.html"><span data-lang="ru" lang="ru">Поддержка</span><span data-lang="en" lang="en">Support</span></a><a href="delete.html"><span data-lang="ru" lang="ru">Удаление профиля</span><span data-lang="en" lang="en">Delete profile</span></a></nav>
+<p>© 2026 Artsiom Siviankou · <a href="mailto:fogcity.game@icloud.com">fogcity.game@icloud.com</a></p>
+<p class="credit"><span data-lang="ru" lang="ru">Карта</span><span data-lang="en" lang="en">Map</span>: <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. <span data-lang="ru" lang="ru">Земля</span><span data-lang="en" lang="en">Earth</span>: <a href="https://science.nasa.gov/earth/earth-observatory/">NASA Earth Observatory</a></p></footer>
+<canvas aria-hidden="true"></canvas>
+<dialog aria-labelledby="title"><button id="close">×</button><h2 id="title"><span data-lang="ru" lang="ru">Обойдите квартал</span><span data-lang="en" lang="en">Walk around the block</span></h2>
+<div class="map"></div><p id="status" aria-live="polite"></p><button id="again" class="gold"><span data-lang="ru" lang="ru">Ещё раз</span><span data-lang="en" lang="en">Replay walk</span></button></dialog>
+<script src="lang.js"></script><script src="home/blocks.js"></script><script src="home/app.js"></script><script src="home/orbit.js"></script></body></html>
