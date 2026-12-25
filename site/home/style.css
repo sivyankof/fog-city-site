@@ -72,7 +72,10 @@ header nav{gap:2.4vw}
 .outline,#motion,#menu,#close,.pick{background:linear-gradient(#3a4a86d9,#232f63d9);border-color:#8f9ed466}
 h1 [lang=ru]{font-size:.86em}
 .intro p,h2{text-wrap:balance}article p{text-wrap:pretty}dialog h2{padding:0 44px}
-.soon{margin-top:2.4vh!important;max-width:none!important;font-size:15px!important;color:#cfd8f7!important}
+/* значок Apple: файл не менять, не двигать и не красить; поле вокруг не меньше четверти высоты */
+.store{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:2.6vh;padding:0 14px}.store a{flex:none;line-height:0;border-radius:7px}
+.intro .store img{display:block;width:auto;height:44px;aspect-ratio:auto;filter:none;animation:none}
+.intro .soon{margin:0;max-width:none;padding:0;font-size:15px;color:#cfd8f7}
 #gameplay article p{text-shadow:0 1px 8px #060d2a}
 .victory h2{min-height:1em}
 #skip{position:absolute;right:4%;bottom:5%;z-index:4;padding:11px 20px;border-radius:30px;background:#101a45b0;border:1px solid #8f9ed466;font-size:15px;opacity:0;pointer-events:none}
@@ -101,14 +104,17 @@ footer .credit{font-size:13px;margin:12px 0 0;opacity:.8}
 @media(max-width:900px){header{padding:0 4%}header .menu{display:none}#menu{display:grid;margin-left:10px}
 .open .menu{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;top:100%;left:0;transform:none;width:100%;background:#080f30;padding:8px 10px 16px}}
 @media(max-width:740px),(max-aspect-ratio:4/5){.pick{margin-right:0}.pick a{line-height:37px;padding:0 10px;font-size:14px}#motion{margin-left:8px}#menu{margin-left:8px}.brand{font-size:19px;gap:8px;white-space:nowrap}.brand img{width:32px;height:32px}
-.soon{margin-top:14px!important;font-size:14px!important}footer nav{display:flex}
+.store{margin-top:16px}.intro .soon{font-size:14px}footer nav{display:flex}
 .gifts li{padding:10px 14px;border-radius:20px}.gifts b{font-size:18px}.gifts img{width:46px;height:46px}
 #rewards article{padding-bottom:64px}#gameplay{background:linear-gradient(#070e2a00 26%,#070e2ab0 46%,#070e2a 60%),var(--walker) 100% 56px/auto 55% no-repeat,#070e2a}.scroll{display:block;bottom:8px;font-size:0}#opening{padding-bottom:36px}.stage:after{background:linear-gradient(#070e2a,transparent 14%,transparent 24%,#070e2ad9 42%,#070e2a 56%)}.phone.anchor{height:min(46svh,100vw)}#styles{padding:80px 5% 50px}#styles h2{margin-bottom:26px}.looks{grid-template-columns:minmax(0,1fr);gap:14px}
 #faq article{padding-top:40px}#skip{right:50%;transform:translateX(50%);bottom:max(14px,env(safe-area-inset-bottom));padding:9px 18px}.tracker{bottom:78px}}
 @media(max-width:380px){.brand span{font-size:16px}}
+/* низкий телефон: значок App Store должен поместиться на первом экране */
+@media(max-height:700px) and (orientation:portrait){.phone.anchor{height:38svh}#opening{padding-bottom:26px}}
+@media(max-height:600px) and (orientation:portrait){.phone.anchor{height:31svh}}
 /* телефон боком: макет справа, текст слева, друг на друга не заходят */
 @media(max-height:600px) and (orientation:landscape){
-#opening{flex-direction:row;justify-content:flex-start;align-items:center;padding:62px 0 14px;gap:0}.intro{width:60%;margin:0 0 0 3%}.intro h1{font-size:26px;margin:4px 0}.actions{margin-top:10px}.actions>*{height:42px}.soon{margin-top:8px!important}
+#opening{flex-direction:row;justify-content:flex-start;align-items:center;padding:62px 0 14px;gap:0}.intro{width:60%;margin:0 0 0 3%}.intro h1{font-size:26px;margin:4px 0}.actions{margin-top:10px}.actions>*{height:42px}.store{margin-top:13px}
 .phone.anchor{position:absolute;left:81%;top:55%;height:76svh;transform:translate(-50%,-50%) rotate(6deg)}#skip{bottom:4%;right:4%;transform:none}.scroll{display:none}
 .tracker{bottom:4%}article{width:52%;margin:0 4%;padding:80px 0 30px}.gifts li{padding:7px 12px}h2{font-size:32px;margin:10px 0}.sky{height:100%}
 .town{height:100%}.stage:after{background:linear-gradient(90deg,#060d2a 3%,#080e30dd 40%,transparent 75%)}#gameplay{background:linear-gradient(90deg,#060d2a 3%,#080e30cc 45%,transparent 80%),var(--walker) 70% center/cover}.story section{align-items:center}
