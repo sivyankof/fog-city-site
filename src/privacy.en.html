@@ -27,23 +27,34 @@
 <li><b>Android.</b> The system copies your progress to your Google cloud without point-by-point routes. A phone-to-phone transfer (Android 12 or later) moves the routes too.</li>
 </ul>
 
-<h2>{icon:cloud-up}4. What goes to the server if you sign in</h2>
+<h2>{icon:lantern-blue}4. Apple Health on iPhone</h2>
+<p>You can connect the game to Apple’s Health app. Until you do, the game doesn’t touch it. Your phone asks for permission to read and to write separately.</p>
+<ul>
+<li><b>What the game reads.</b> New workouts with a route that you start after connecting: walks, runs, hikes, wheelchair walks and bike rides. Walks, runs, hikes and wheelchair walks lift the fog the way a normal walk does; a bike ride leaves only a light haze. The game looks in Health only while it is open. It doesn’t ask for heart rate, steps, weight or calories.</li>
+<li><b>What the game writes.</b> Walks you start with “Let’s go”: time, distance and route. These records are yours and stay in Health even if you delete your game profile.</li>
+<li><b>Where it is kept.</b> Routes from Health are stored only on your phone. They don’t go to the game server or into your phone’s backup.</li>
+<li><b>What can still reach the server.</b> If you turned on the progress backup, the revealed map and the summary of such a walk go there, like any other walk. Friends see its distance and revealed area as part of your weekly totals. These walks don’t count in the city ranking.</li>
+<li><b>How to turn it off.</b> Reading and writing have separate switches in the game settings, and access is managed in the iPhone settings. Walks already counted stay in the game.</li>
+</ul>
+<p>Data from Health is used only for the game itself. We don’t use it for advertising and don’t sell it to anyone.</p>
+
+<h2>{icon:cloud-up}5. What goes to the server if you sign in</h2>
 <p>You can sign in with Apple or Google; it is optional. Friends, the city ranking and the progress backup are each turned on separately.</p>
 <div class="cards">
 <section><h3>Sign-in</h3><p>Email and name from Apple or Google, player ID, network address and details of your phone’s system.</p><p class="who"><b>Who sees it:</b> the sign-in service and us. Other players don’t. With Apple you can hide your email.</p></section>
 <section><h3>Game name and level</h3><p>The name is made of the game’s own words and a number. You can’t type your own text into it.</p><p class="who"><b>Who sees it:</b> your friends. Anyone you give an invite code to sees the name.</p></section>
 <section><h3>Friends</h3><p>How much you have revealed in total and, for this week and last, the area revealed, kilometres and caches, up to yesterday. An invite code works for 7 days.</p><p class="who"><b>Who sees it:</b> only your friends. They don’t see places, routes or walk times.</p></section>
 <section><h3>City ranking</h3><p>If you join: the city you chose, your game name and the area revealed this week and last.</p><p class="who"><b>Who sees it:</b> members of that city’s ranking. The numbers can show whether you walked yesterday.</p></section>
-<section class="wide"><h3>Progress backup</h3><p>If you turn it on: your revealed map in cells of about 2–5 metres, caches found, walk summaries with start and end times, achievements, items bought with sparks and look settings. <b>It can show where you go and when you walked.</b> It holds no point-by-point routes.</p><p class="who"><b>Who sees it:</b> other players don’t. We have technical access to the database, see section 7.</p></section>
+<section class="wide"><h3>Progress backup</h3><p>If you turn it on: your revealed map in cells of about 2–5 metres, caches found, walk summaries with start and end times, achievements, items bought with sparks and look settings. <b>It can show where you go and when you walked.</b> It holds no point-by-point routes.</p><p class="who"><b>Who sees it:</b> other players don’t. We have technical access to the database, see section 8.</p></section>
 </div>
 
-<h2>{icon:lantern}5. Why we need this data</h2>
+<h2>{icon:lantern}6. Why we need this data</h2>
 <p>We use it only to run the game: to recognise you when you sign in, show numbers to friends and in the ranking, bring your progress back on a new phone, keep track of purchases, answer your email and keep cheaters out of the ranking. We don’t use it for advertising or profiling.</p>
 <p>If you write to us from the game, it drafts an email and may add the game version, phone model, system and language. You can see these details, delete them, and you send the email yourself.</p>
 <p>Two services also keep statistics of their own. RevenueCat counts purchases and the countries they were made in. When you sign in, Google collects your player ID, a device ID, technical data and information about how sign-in is used.</p>
-<p>If EU or UK rules apply to you: sign-in, friends and purchases are needed to give you what you asked for (performance of a contract). Location access, the progress backup and the ranking rely on your consent, which you can withdraw. Protecting the ranking from cheating is our legitimate interest.</p>
+<p>If EU or UK rules apply to you: sign-in, friends and purchases are needed to give you what you asked for (performance of a contract). Access to location and Health, the progress backup and the ranking rely on your consent, which you can withdraw. Protecting the ranking from cheating is our legitimate interest.</p>
 
-<h2>{icon:gear}6. Services that help run the game</h2>
+<h2>{icon:gear}7. Services that help run the game</h2>
 <ul>
 <li><b>Google Firebase</b> provides sign-in, the database and shared game files. The database is in Frankfurt, Germany; the sign-in service runs in the USA. Once a day the game, even without sign-in, asks Firebase for a shared file of game numbers: the request has no player ID or location, but the service sees your network address. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></li>
 <li><b>OpenFreeMap</b> serves the map. It sees your phone’s network address and which parts of the map the game loads: those you look at and those where you walk. <a href="https://openfreemap.org/privacy/">OpenFreeMap privacy</a></li>
@@ -52,10 +63,10 @@
 </ul>
 <p>We give these services only what they need to do their job, and choose ones that commit to protecting data at least as well as described here. We share data with no one else unless the law requires it.</p>
 
-<h2>{icon:shield}7. How data is protected</h2>
+<h2>{icon:shield}8. How data is protected</h2>
 <p>The game talks to the server over an encrypted connection. Database rules open each record only to the people it is meant for: you and, for your numbers, your friends or ranking members. Google stores the database encrypted. The developer has technical access to the database. It is needed to fix faults, delete profiles on request and remove cheaters from the ranking.</p>
 
-<h2>{icon:hourglass}8. How long data is kept and how to delete it</h2>
+<h2>{icon:hourglass}9. How long data is kept and how to delete it</h2>
 <ul>
 <li><b>On your phone</b> data stays until you delete the game.</li>
 <li><b>On the server</b> it stays while your profile exists. Ranking numbers older than last week are erased when the game sends new ones.</li>
@@ -67,17 +78,17 @@
 <li>We delete support emails if you ask us to.</li>
 </ul>
 
-<h2>{icon:key}9. Your rights</h2>
+<h2>{icon:key}10. Your rights</h2>
 <p>You can ask what data we have about you, get a copy, correct or delete it, and withdraw consent. Everything the game keeps on your phone can be saved as one file: Settings → Privacy → Download my data. For anything else, write to {mail}. If you live in the EU or the UK, you can also complain to your data protection authority.</p>
 
-<h2>{icon:sun}10. Children</h2>
+<h2>{icon:sun}11. Children</h2>
 <p>Fog City is not intended for children under 13, and we do not knowingly collect their data. If you find that a child has created a profile, email us and we will delete it.</p>
 
-<h2>{icon:bell}11. Notifications</h2>
+<h2>{icon:bell}12. Notifications</h2>
 <p>The game shows only notifications made by the phone itself, such as walk recording and “This block is yours!”. They don’t go through our server. You can turn them off in the phone settings.</p>
 
-<h2>{icon:globe}12. This website</h2>
+<h2>{icon:globe}13. This website</h2>
 <p>This site has no cookies, counters or ads. It is hosted on GitHub Pages, and GitHub logs visitors’ network addresses for security. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy</a></p>
 
-<h2>{icon:calendar}13. Changes</h2>
+<h2>{icon:calendar}14. Changes</h2>
 <p>A new version will appear on this page with a new date. We will also announce important changes in the game.</p>
