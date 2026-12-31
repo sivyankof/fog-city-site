@@ -1,0 +1,9 @@
+/* Tiny Earth («Живая Земля»): общие страницы сайта, но своё звёздное небо вместо ночного города Fog City. */
+:root{--night:#0d0b22;--edge:rgba(190,196,255,.2);--glass:linear-gradient(rgba(45,42,92,.94),rgba(27,25,62,.95))}
+body::before{background:
+ radial-gradient(1.5px 1.5px at 40px 60px,#fff,transparent),radial-gradient(1px 1px at 130px 190px,#fffc,transparent),radial-gradient(1.5px 1.5px at 230px 110px,#ffe9c4,transparent),
+ radial-gradient(1px 1px at 300px 260px,#fff9,transparent),radial-gradient(1px 1px at 80px 300px,#cfd6ff,transparent),radial-gradient(1px 1px at 190px 30px,#fff9,transparent),
+ radial-gradient(90vmax 60vmax at 85% -10%,#4a2a6a,transparent 70%),radial-gradient(80vmax 60vmax at 0 100%,#1c3a6e,transparent 70%),#0d0b22;
+ background-size:340px 340px,340px 340px,340px 340px,340px 340px,340px 340px,340px 340px,auto,auto,auto}
+.title img{filter:drop-shadow(0 0 34px rgba(206,120,220,.4)) drop-shadow(0 10px 14px rgba(5,8,24,.6))}
+.brand img{border-radius:0;box-shadow:none}
