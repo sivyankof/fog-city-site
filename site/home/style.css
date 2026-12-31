@@ -83,16 +83,18 @@ h1 [lang=ru]{font-size:.86em}
 .gifts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .gifts li{display:flex;align-items:center;gap:16px;padding:13px 18px 13px 14px;border-radius:24px;background:linear-gradient(#3a4a86e0,#1f2a5ce0);border:1px solid #8f9ed44d;line-height:1.4;color:#dfe6ff}
 .gifts img{flex:none}.gifts b{display:block;font-weight:800;font-size:20px;color:#fff}
-/* раздел «Три стиля» и вопросы закрывают картинку города: текст на ровном тёмном */
+/* раздел «Стили карты» и вопросы закрывают картинку города: текст на ровном тёмном */
 .story{z-index:0}
 #styles,#faq{z-index:1;background:#070e2a}
 #styles{justify-content:center;min-height:0;padding:110px 5% 90px}#styles>div{width:min(100%,1240px)}
 #styles:before{content:'';position:absolute;inset:-60px 0 auto;height:61px;background:linear-gradient(transparent,#070e2a);pointer-events:none}
 #styles h2{text-align:center;margin:0 0 44px}
-.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-figure{margin:0;position:relative;border-radius:26px;overflow:hidden;border:1px solid #8f9ed466;box-shadow:0 18px 40px #02061a99}
+.looks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+figure{container-type:inline-size;margin:0;position:relative;border-radius:26px;overflow:hidden;border:1px solid #8f9ed466;box-shadow:0 18px 40px #02061a99}
 figure img{display:block;width:100%;height:auto}
-figcaption{position:absolute;left:14px;bottom:14px;padding:8px 18px;border-radius:30px;background:linear-gradient(#3a4a86f0,#232f63f0);border:1px solid #8f9ed466;font-weight:800;font-size:18px}
+figcaption{position:absolute;left:10px;bottom:10px;padding:.4em .85em;white-space:nowrap;border-radius:30px;background:linear-gradient(#3a4a86f0,#232f63f0);border:1px solid #8f9ed466;font-weight:800;font-size:13px;font-size:clamp(11px,9cqi,17px)}
+@media(max-width:740px){.looks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-aspect-ratio:4/5),(max-width:740px) and (min-height:601px){.looks{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.looks figure:first-child{grid-column:span 2}.looks figure:first-child img{aspect-ratio:16/10;object-fit:cover}}
 #faq{background:radial-gradient(ellipse at bottom,#233778,transparent 74%),#070e2a;min-height:0}
 #faq{scroll-margin-top:56px}#faq article{padding:60px 0 50px}#faq p a{color:#ffd366;text-decoration:underline}summary{display:flex;justify-content:space-between;gap:16px}summary:after{float:none}
 footer{position:relative;z-index:1;text-align:center;padding:36px 5% 44px;background:#0c1636;font-size:15px;color:#cfd8f7}
@@ -106,7 +108,7 @@ footer .credit{font-size:13px;margin:12px 0 0;opacity:.8}
 @media(max-width:740px),(max-aspect-ratio:4/5){.pick{margin-right:0}.pick a{line-height:37px;padding:0 10px;font-size:14px}#motion{margin-left:8px}#menu{margin-left:8px}.brand{font-size:19px;gap:8px;white-space:nowrap}.brand img{width:32px;height:32px}
 .store{margin-top:16px}.intro .soon{font-size:14px}footer nav{display:flex}
 .gifts li{padding:10px 14px;border-radius:20px}.gifts b{font-size:18px}.gifts img{width:46px;height:46px}
-#rewards article{padding-bottom:64px}#gameplay{background:linear-gradient(#070e2a00 26%,#070e2ab0 46%,#070e2a 60%),var(--walker) 100% 56px/auto 55% no-repeat,#070e2a}.scroll{display:block;bottom:8px;font-size:0}#opening{padding-bottom:36px}.stage:after{background:linear-gradient(#070e2a,transparent 14%,transparent 24%,#070e2ad9 42%,#070e2a 56%)}.phone.anchor{height:min(46svh,100vw)}#styles{padding:80px 5% 50px}#styles h2{margin-bottom:26px}.looks{grid-template-columns:minmax(0,1fr);gap:14px}
+#rewards article{padding-bottom:64px}#gameplay{background:linear-gradient(#070e2a00 26%,#070e2ab0 46%,#070e2a 60%),var(--walker) 100% 56px/auto 55% no-repeat,#070e2a}.scroll{display:block;bottom:8px;font-size:0}#opening{padding-bottom:36px}.stage:after{background:linear-gradient(#070e2a,transparent 14%,transparent 24%,#070e2ad9 42%,#070e2a 56%)}.phone.anchor{height:min(46svh,100vw)}#styles{padding:80px 5% 50px}#styles h2{margin-bottom:26px}
 #faq article{padding-top:40px}#skip{right:50%;transform:translateX(50%);bottom:max(14px,env(safe-area-inset-bottom));padding:9px 18px}.tracker{bottom:78px}}
 @media(max-width:380px){.brand span{font-size:16px}}
 /* низкий телефон: значок App Store должен поместиться на первом экране */
@@ -118,7 +120,7 @@ footer .credit{font-size:13px;margin:12px 0 0;opacity:.8}
 .phone.anchor{position:absolute;left:81%;top:55%;height:76svh;transform:translate(-50%,-50%) rotate(6deg)}#skip{bottom:4%;right:4%;transform:none}.scroll{display:none}
 .tracker{bottom:4%}article{width:52%;margin:0 4%;padding:80px 0 30px}.gifts li{padding:7px 12px}h2{font-size:32px;margin:10px 0}.sky{height:100%}
 .town{height:100%}.stage:after{background:linear-gradient(90deg,#060d2a 3%,#080e30dd 40%,transparent 75%)}#gameplay{background:linear-gradient(90deg,#060d2a 3%,#080e30cc 45%,transparent 80%),var(--walker) 70% center/cover}.story section{align-items:center}
-.looks{grid-template-columns:repeat(3,minmax(0,1fr))}figcaption{font-size:15px;padding:5px 12px}}
+}
 @media(max-width:740px) and (max-height:700px) and (orientation:portrait){h2{font-size:33px}.gifts{gap:8px}.gifts li{font-size:15px;padding:8px 12px}#rewards article{padding-bottom:40px}.town{height:52%}.stage:after{background:linear-gradient(#070e2a,transparent 14%,transparent 22%,#070e2ad9 36%,#070e2a 50%)}}
 @media(max-height:620px) and (orientation:portrait){.scroll{display:none}#gameplay,#rewards{min-height:680px}}
 @media(max-width:350px){.brand span{display:none!important}}
